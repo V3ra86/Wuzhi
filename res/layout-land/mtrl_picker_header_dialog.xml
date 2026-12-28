@@ -1,0 +1,20 @@
+<merge xmlns:android="http://schemas.android.com/apk/res/android">
+ <LinearLayout android:id="@+id/mtrl_picker_header" android:orientation="vertical"
+  android:layout_width="156dp" android:layout_height="match_parent"
+  android:gravity="center_vertical" android:paddingStart="18dp" android:paddingEnd="10dp"
+  android:paddingTop="14dp" android:paddingBottom="12dp" android:baselineAligned="false">
+  <LinearLayout android:id="@+id/mtrl_picker_header_title_and_selection" android:orientation="vertical"
+   android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1">
+   <TextView android:id="@+id/mtrl_picker_title_text" android:layout_width="match_parent"
+    android:layout_height="wrap_content" android:textSize="14sp" android:textColor="?android:attr/textColorSecondary"
+    android:includeFontPadding="true" android:maxLines="1" android:ellipsize="end"/>
+   <TextView android:id="@+id/mtrl_picker_header_selection_text" android:layout_width="match_parent"
+    android:layout_height="112dp" android:layout_marginTop="4dp" android:gravity="start|center_vertical"
+    android:textColor="?attr/colorPrimary" android:textStyle="bold" android:includeFontPadding="true"
+    android:autoSizeTextType="uniform" android:autoSizeMinTextSize="10dp" android:autoSizeMaxTextSize="23sp"
+    android:autoSizeStepGranularity="1px" android:maxLines="3"/>
+  </LinearLayout>
+  <include layout="@layout/mtrl_picker_header_toggle" android:layout_width="48dp" android:layout_height="48dp"
+   android:layout_gravity="start" android:layout_margin="0dp"/>
+ </LinearLayout>
+</merge>

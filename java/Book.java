@@ -59,6 +59,7 @@ class Book {
  }
  static void check(R r){
   if(r.name().trim().isEmpty())throw new IllegalArgumentException("请填名称");
+  if(r.is("sub"))Billing.validate(r);
   if(r.is("item")){
    if(r.num("s")<0||r.num("s")>=states.length)throw new IllegalArgumentException("状态错误");
    if(!r.v("date").equals("?"))date(r.v("date"));

@@ -1,0 +1,17 @@
+plugins { id 'com.android.application' version '8.7.3' }
+android {
+ namespace 'cn.wuzhi.offline'
+ compileSdk 35
+ buildToolsVersion '35.0.0'
+ defaultConfig { applicationId 'cn.wuzhi.offline'; minSdk 26; targetSdk 35; versionCode 7; versionName '0.4.1' }
+ sourceSets { main { manifest.srcFile 'AndroidManifest.xml'; java.srcDirs=['java']; res.srcDirs=['res']; assets.srcDirs=['assets'] }
+ test.java.srcDirs=['test'] }
+ testOptions { unitTests.includeAndroidResources=true; unitTests.all { if(rootProject.file('../android-all-15-robolectric-12650502.jar').exists()){systemProperty 'robolectric.offline','true'; systemProperty 'robolectric.dependency.dir',rootProject.file('..').absolutePath; systemProperty 'robolectric.usePreinstrumentedJars','false'}; maxHeapSize='1500m'; systemProperty 'robolectric.dependency.repo.url','https://repo.maven.apache.org/maven2' } }
+}
+dependencies {
+ implementation 'com.google.android.material:material:1.12.0'
+ testImplementation 'junit:junit:4.13.2'
+ testImplementation 'org.robolectric:robolectric:4.14.1'
+}
+
+

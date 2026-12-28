@@ -1,4 +1,5 @@
 package cn.wuzhi.offline;
+import cn.wuzhi.offline.Book.R;
 import android.graphics.*;
 import android.view.*;
 import android.content.*;

@@ -1,0 +1,12 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/date_picker_actions"
+ android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+ android:paddingEnd="14dp" android:gravity="center_vertical|end">
+ <Button android:id="@+id/cancel_button" style="?attr/borderlessButtonStyle"
+  android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="72dp"
+  android:maxLines="1" android:textSize="15sp" android:textColor="?android:attr/textColorSecondary"
+  android:text="取消"/>
+ <Button android:id="@+id/confirm_button" style="?attr/borderlessButtonStyle"
+  android:layout_width="wrap_content" android:layout_height="48dp" android:minWidth="72dp"
+  android:maxLines="1" android:textSize="15sp" android:textColor="?attr/colorPrimary"
+  android:text="确定"/>
+</LinearLayout>

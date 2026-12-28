@@ -1,10 +1,14 @@
 # 物值
 
-**Android 8.0+　·　Java 原生　·　离线使用　·　v0.2.2 试用版**
+**Android 8.0+　·　Java 原生　·　离线使用　·　v0.4.1 试用版**
 
 物值是一款离线优先的 Android 个人物品管理应用。用组合文件夹管理整套设备和独立配件，追踪日均成本、维修与回收，买前用心愿单和换新模拟做决定。
 
-[下载试用版 APK](https://github.com/V3ra86/Wuzhi/releases/download/v0.2.2/Wuzhi-0.2.2.apk) · [使用与构建](GUIDE.md) · [测试记录](REPORT.md) · [版本说明](CHANGELOG.md)
+[下载试用版 APK](https://github.com/V3ra86/Wuzhi/releases/download/v0.4.1/Wuzhi-0.4.1.apk) · [使用与构建](GUIDE.md) · [测试记录](REPORT.md) · [版本说明](CHANGELOG.md)
+
+## 本次更新 · v0.4.1
+
+新增周期订阅、扣费日历和支出统计。首页可切换全部、实物和订阅。修复中文日期重叠及按钮配色问题。[查看完整更新日志](CHANGELOG.md)
 
 ## 一台电脑，几次升级，究竟花了多少钱？
 
@@ -20,7 +24,7 @@
 | 找到一件东西 | 按名称、标签或位置搜索，按状态、分类和购买年份筛选 |
 | 看懂成本 | 分开查看购入额、净支出和二手估值，按持有天数或已记录使用次数分摊 |
 | 判断要不要买 | 写下理由与预算，设置冷静期，对比换新与继续使用的成本 |
-| 只留下常用功能 | 在「我的 → 功能管理」开关 20 个模块，支持浅色和深色模式 |
+| 只留下常用功能 | 在「我的 → 功能管理」按需开启功能，支持浅色和深色模式 |
 
 ## 给物品和文件夹选个图标
 
@@ -39,3 +43,4 @@
 当前为测试签名预发布版。提醒只在应用内显示。自行构建的安装包通常无法覆盖安装已发布版本，请先备份。
 
 [Microsoft Fluent Emoji](https://github.com/microsoft/fluentui-emoji) 采用 [MIT 许可](assets/Fluent-LICENSE.txt)。[OpenMoji](https://github.com/hfg-gmuend/openmoji) 15.1.0 由 OpenMoji Contributors 创作，使用 [CC BY-SA 4.0](assets/OpenMoji-License.txt)，此处将 SVG 转为 PNG，相关图标及其预览沿用该许可。项目自有代码暂未指定开源许可证。
+

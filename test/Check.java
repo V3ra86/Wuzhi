@@ -1,4 +1,4 @@
-package cn.wuzhi.offline;
+package cn.wuzhi.offline; import cn.wuzhi.offline.Book.R;
 import java.io.*;import java.time.*;import static cn.wuzhi.offline.Book.*;
 public class Check {
  static void reject(Runnable fn){try{fn.run();throw new AssertionError();}catch(RuntimeException ok){}}
@@ -20,3 +20,4 @@ public class Check {
  System.out.println("PASS: costs, dates, CSV, disposal, nested folders, replacement, moves, cycle guard, persistence");
  }
 }
+
